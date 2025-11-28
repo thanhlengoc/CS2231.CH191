@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+scipy
+pydantic
+google-genai
+plotly
